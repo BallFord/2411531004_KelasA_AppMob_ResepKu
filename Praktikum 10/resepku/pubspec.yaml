@@ -1,0 +1,52 @@
+name: resepku
+description: "Aplikasi ResepKu Praktikum Mobile"
+publish_to: 'none'
+version: 1.0.0+10
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  cached_network_image: ^4.0.7
+  cloud_firestore: ^7.2.0
+  firebase_auth: ^7.1.0
+  firebase_core: ^5.2.0
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  path: ^1.9.1
+  provider: ^6.0.0
+  shared_preferences: ^2.5.6
+  sqflite: ^2.4.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.3
+  sqflite_common_ffi: ^2.4.7
+  shared_preferences_platform_interface: ^2.4.2
+
+# Ikon aplikasi: jalankan `dart run flutter_launcher_icons` (Modul 10, Langkah C.2)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#F4511E"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+  adaptive_icon_foreground_inset: 0 # gambar foreground sudah memiliki ruang tepi
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700

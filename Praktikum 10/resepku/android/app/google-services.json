@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1094259457596",
+    "project_id": "resepku-2411531004",
+    "storage_bucket": "resepku-2411531004.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1094259457596:android:4fc7f75922b811ded90d39",
+        "android_client_info": {
+          "package_name": "com.example.praktikum6_appmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmW9JYo61YI0VWdN3xXvb8Et7rw0NQfWs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
